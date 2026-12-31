@@ -1,0 +1,69 @@
+{
+    "debugView": 0,
+    "refractionColor": {
+        "r": 0.7799656391143799,
+        "g": 0.9645707011222839,
+        "b": 1.0,
+        "a": 1.0
+    },
+    "scatteringColor": {
+        "r": 0.003053899621590972,
+        "g": 0.024335483089089395,
+        "b": 0.3936213552951813,
+        "a": 1.0
+    },
+    "deepColor": {
+        "r": 0.0,
+        "g": 0.04872230067849159,
+        "b": 0.3962264060974121,
+        "a": 1.0
+    },
+    "scatterIntensity": 1.0,
+    "deepDepth": 3.0,
+    "deepStartDistance": 0.0,
+    "deepEndDistance": 400.0,
+    "skyReflection": 0.1940000057220459,
+    "angleTransparency": 0.22699999809265138,
+    "shallowClearDepth": 2.259999990463257,
+    "edgeSoftness": 1.899999976158142,
+    "useFoam": false,
+    "specularStrength": 2.0,
+    "specularArea": 0.07599999755620957,
+    "sun": {
+        "instanceID": 48410
+    },
+    "fresnelDistortion": 2.8299999237060549,
+    "fresnelStrength": 0.2800000011920929,
+    "fresnelPower": 1.600000023841858,
+    "viewColorShift": 1.5399999618530274,
+    "specularColor": {
+        "r": 0.43081754446029665,
+        "g": 0.7343814969062805,
+        "b": 1.0,
+        "a": 1.0
+    },
+    "detailDensity": 8.0,
+    "waveWidth": 0.7200000286102295,
+    "waveDirection": 90.0,
+    "waveHeight": 2.299999952316284,
+    "waveSteepness": 1.0,
+    "waveSpeed": 1.0,
+    "refractionStrength": 4.0,
+    "refractionIndex": 1.625,
+    "refractionMaxDepth": 4.0,
+    "absorbStrength": 7.0,
+    "causticsStrength": 0.0,
+    "causticsDensity": 3.0,
+    "causticsSpeed": 3.0,
+    "causticsDepth": 0.5,
+    "foamColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+    },
+    "foamRange": 3.0,
+    "foamStrength": 0.34700000286102297,
+    "foamAlpha": 1.0,
+    "foamDensity": 0.5
+}
