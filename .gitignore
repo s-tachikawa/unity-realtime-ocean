@@ -1,0 +1,30 @@
+# 素材本体（HDDに置く。ASSETS.mdに一覧を残す）
+/LocalAssets/
+Assets/Ocean/LocalAssets/
+
+# Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Ll]ogs/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+*.csproj
+*.sln
+*.user
+/UserSettings/
+
+# Visual Studio / CMake
+/.vs/
+/out/
+*.suo
+*.userosscache
+
+# Blender
+*.blend1
+*.blend2
+
+# OS・エディタ
+.DS_Store
+Thumbs.db
+Desktop.ini
